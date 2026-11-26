@@ -1,0 +1,18 @@
+# This is a source-only repository. Layout XML, registry exports, decompiler output,
+# screenshots, credentials, logs and local builds belong outside its tracked files.
+*
+!/.gitignore
+!/README.md
+!/Manage-FencesLayouts.ps1
+!/src/
+!/src/Desktop.cs
+!/src/IconRows.cs
+!/src/Layout.cs
+!/src/Watcher.cs
+!/src/primary.manifest
+!/tests/
+!/tests/LayoutTests.cs
+!/embedded/
+!/embedded/Build-Embedded.ps1
+!/embedded/PrimaryScreenLayout.cs
+!/embedded/export-edits.json

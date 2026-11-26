@@ -1,0 +1,348 @@
+{
+  "format": 1,
+  "ilspyVersion": "9.1.0.7988",
+  "files": [
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizePane.cs",
+      "before": "37ea765a06ea18df1b03645ae831c9294e3a73832524a264a1f70b775d2da854",
+      "after": "20b0b70c255d5a50998a583e4bfd7c46a2da986837fcfe9050902db4e76f0a31",
+      "edits": [
+        [46200, 0, "((System.Windows.Forms.Label)"],
+        [46213, 0, ")"],
+        [47064, 0, "((System.Windows.Forms.Label)"],
+        [47089, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizePaneDefaultRule.cs",
+      "before": "438ed6f2e7bcb22d41b166425811a02bd9540bfae4624fb5ed033bb47fc9f9be",
+      "after": "f087ef87f8d0df36a12e035ce379f3d5676cd90344429965298292f12071a635",
+      "edits": [
+        [7339, 0, "((System.Windows.Forms.Label)"],
+        [7362, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizePaneElementFence.cs",
+      "before": "988910d7c1f9c0ea308d6bb7c868d20067078d68e40f111dd1c4c9e9bfcd934e",
+      "after": "f5919772b31c198c6377de5eac1025220650d47706d7d74d731e22afa135bd04",
+      "edits": [
+        [5549, 0, "((System.Windows.Forms.Label)"],
+        [5562, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizePaneRule.cs",
+      "before": "997a0f3de03e6737b2d44f120738688a5c04da8d05e67b86056882cf057e1431",
+      "after": "e107dd3dd0b073acd255d82703636c41c9d0374dc664f88e47dc235e0d9a623b",
+      "edits": [
+        [14222, 0, "((System.Windows.Forms.Label)"],
+        [14245, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizePaneRuleGroup.cs",
+      "before": "6332e58b45e1bf364164cd54f2f0b396c700d1d4cda87d336de55dc6c79f4a87",
+      "after": "2212121dfbe7d6e3e4c88eb27f3f6a0eb97785304b53a7c20e7af1f5016e9045",
+      "edits": [
+        [9987, 0, "((System.Windows.Forms.Label)"],
+        [10008, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/OrganizeRuleCriteriaItem.cs",
+      "before": "e197f403377ca5d38b90ec6079e4a9bdb1d0673038738d9fb72b34ff41dd46a8",
+      "after": "ffd6bae981f3ff78c2e49fd95a367f4ec93bdb82da92c3d0a320358441fe788b",
+      "edits": [
+        [4894, 0, "(object)"],
+        [6193, 0, "(object)"],
+        [6766, 0, "(object)"],
+        [7506, 0, "(object)"],
+        [7644, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/RuleEditor.cs",
+      "before": "06ecf9cce5a329cf4fa6a79df9f7ff115127ce175e491833f66c7271a7d5c1d1",
+      "after": "afeb1f8f2d1acfe8282167fe68b570958e8d933d19b20db63ba257ef215d68d9",
+      "edits": [
+        [6156, 0, "(object)"],
+        [6225, 0, "(object)"],
+        [16746, 0, "((System.Windows.Forms.Label)"],
+        [16770, 0, ")"],
+        [19879, 0, "((System.Windows.Forms.Label)"],
+        [19903, 0, ")"],
+        [20668, 0, "((System.Windows.Forms.Label)"],
+        [20688, 0, ")"],
+        [21411, 0, "((System.Windows.Forms.Label)"],
+        [21429, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/RuleEditor_Criteria.cs",
+      "before": "8e38d76652539b6b276b9d7ec4425b6584223d3db70341e29e190cf3bf89141f",
+      "after": "4a20ccdeb6875cc9ef5132323d2f881aadc8faff36809eb0a914dafa5d8ad949",
+      "edits": [
+        [5237, 0, "(object)"],
+        [5796, 0, "(object)"],
+        [6394, 0, "(object)"],
+        [6575, 0, "(object)"],
+        [6814, 0, "(object)"],
+        [7056, 0, "(object)"],
+        [7148, 0, "(object)"],
+        [7721, 0, "(object)"],
+        [7783, 0, "(object)"],
+        [8074, 0, "(object)"],
+        [8176, 0, "(object)"],
+        [8278, 0, "(object)"],
+        [8386, 0, "(object)"],
+        [8488, 0, "(object)"],
+        [8594, 0, "(object)"],
+        [8704, 0, "(object)"],
+        [8816, 0, "(object)"],
+        [8918, 0, "(object)"],
+        [9030, 0, "(object)"],
+        [11344, 0, "(object)"],
+        [11802, 0, "(object)"],
+        [11978, 0, "(object)"],
+        [12145, 0, "(object)"],
+        [12901, 0, "(object)"],
+        [19640, 0, "(object)"],
+        [19998, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/ToolsBackupRestore.cs",
+      "before": "af4017689afc3b1690a87f8397132527c3a3d3e753feddd53c3e428a6685d2f3",
+      "after": "bf424b4896c06640b72d65f9b00ef57de2988f9605daffff92a26452962cb667",
+      "edits": [
+        [11540, 0, "((System.Windows.Forms.Label)"],
+        [11551, 0, ")"],
+        [12217, 0, "((System.Windows.Forms.Label)"],
+        [12231, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Dialogs/Panes/ToolsPaneB.cs",
+      "before": "316afd9fa05f37dfc35fadea8a6c906e1b71d9f95b59a89cb8a5649ee540953c",
+      "after": "3d207a1436c32158ec67440539fe9bcd7c55dde0e6c3fcb2f1110821677a97a7",
+      "edits": [
+        [4430, 0, "\t\t\t\tFencesPrimary.PrimaryScreenLayout.RefreshCurrent(resolutionLastFingerprint, resolutionFingerprint);\n"],
+        [9741, 0, "\t\t\tFencesPrimary.PrimaryScreenLayout.Fit(deskGroupSettings, resolutionLastFingerprint, resolutionFingerprint);\n"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Features.cs",
+      "before": "1592b1d5aeb5f8fc70966546990b22cb24f4a6b8116f338840b298bc794c79ec",
+      "after": "51a139ee90124b70ad89794d382dffa3dd148096186aa6cc9be10a3b1a61bc5c",
+      "edits": [
+        [5750, 0, "(object)"],
+        [5812, 0, "(object)"],
+        [5901, 0, "(object)"],
+        [5990, 0, "(object)"],
+        [6079, 0, "(object)"],
+        [6172, 0, "(object)"],
+        [6260, 0, "(object)"],
+        [6347, 0, "(object)"],
+        [6436, 0, "(object)"],
+        [6537, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Helpers/Bitmap32.cs",
+      "before": "3bd570794416dee239a3cd36ec05eda3c8bf0884fbaf282ace769229e25b7e8c",
+      "after": "98bb08f5a58077e34ee8ff7bf579cadf3e706ab9aeb7cccee88da8b0f55fb04c",
+      "edits": [
+        [3095, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Helpers/Shell/Links.cs",
+      "before": "7347d129dc2ba088265916ff87fd469ba1be4322a49351fd0df77e318ada53ed",
+      "after": "4f3bb49182c00f5c91e1727ef2854a7d57d7f05fabe18701242250800da3deaa",
+      "edits": [
+        [7277, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/NewUI/Panels/FeaturesDesktopSwipe.cs",
+      "before": "9860fb64bb733f0a082cc850267844167aadbfd4420eeb648d4a31a6587f226f",
+      "after": "9582fe52feda0509d670a4c8033cb7895667b0a1379fb61b1d197408940aa775",
+      "edits": [
+        [26800, 0, "((System.Windows.Forms.Label)"],
+        [26814, 0, ")"],
+        [27605, 0, "((System.Windows.Forms.Label)"],
+        [27622, 0, ")"],
+        [28519, 0, "((System.Windows.Forms.Label)"],
+        [28545, 0, ")"],
+        [29363, 0, "((System.Windows.Forms.Label)"],
+        [29377, 0, ")"],
+        [30229, 0, "((System.Windows.Forms.Label)"],
+        [30247, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/NewUI/Panels/FeaturesKioskMode.cs",
+      "before": "e96e7050a7a46772493c7de5c2fa416b86112b997a77b1a1643b2a66133c17cc",
+      "after": "2846e0d78060f2a7a322bcae7ffa2c5c96cb39f35af405ff70db4a544e405744",
+      "edits": [
+        [10475, 0, "((System.Windows.Forms.Label)"],
+        [10489, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/NewUI/Panels/FeaturesQuickHide.cs",
+      "before": "0f1d605f6a359ae178f1f21d367c93dc0d597798fae21377d956d8f297204100",
+      "after": "785ae4d9a0d2d5537f58569df6b5f356d60d6632faa6be59a469d71a847c6ce9",
+      "edits": [
+        [23520, 0, "((System.Windows.Forms.Label)"],
+        [23534, 0, ")"],
+        [24332, 0, "((System.Windows.Forms.Label)"],
+        [24351, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/NewUI/Panels/FeaturesSnapshots.cs",
+      "before": "b078c7531ed9c80776e3feca9885f33257f59173428df95b57a9cd47609a01d6",
+      "after": "fdbb2a1a358aa789c339d50d082d25be1b14c402d92a3d6e38204c3126e982a1",
+      "edits": [
+        [34399, 0, "((System.Windows.Forms.Label)"],
+        [34429, 0, ")"],
+        [53207, 0, "((System.Windows.Forms.Label)"],
+        [53233, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/OEMLayouts/OEMLayoutBuilder.cs",
+      "before": "35b588a4e69f4e0580c3f24745722ce836e24be1a53ef1aff3044abb04782a78",
+      "after": "a7f570287793f527d7386b5d708b5daa38ac8bc932a4ed349aa04cc5bb62283c",
+      "edits": [
+        [15127, 0, "((System.Windows.Forms.Label)"],
+        [15141, 0, ")"],
+        [16196, 0, "((System.Windows.Forms.Label)"],
+        [16222, 0, ")"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Simulation/Criteria.cs",
+      "before": "ca1d0818afa334533a920ff885a6a6dbe810c5c749accc4ccc95ac1912327064",
+      "after": "ba6b67ce231ff8825c2d91ea1c6fa7b3287399e7579273eba05e162aed8a86f8",
+      "edits": [
+        [7614, 0, "(object)"],
+        [7644, 0, "(object)"],
+        [7753, 0, "(object)"],
+        [7919, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "DesktopDockUI/Simulation/Rule.cs",
+      "before": "7b0655193ed37bf3e87ce3f49971c07bfd0bfb7ecdbd1592a3fdb44349f0a0e2",
+      "after": "4174928ff2f6923e4cb39832163adc7a7d0d894b7187d8fc41b4d56dc7657b6f",
+      "edits": [
+        [1537, 0, "(object)"],
+        [1580, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/SDK/Samples/VistaBridge/Interop/NativeTaskDialog.cs",
+      "before": "1b30e1d82197acc89ca1dc01f8220f0c2fc8dd42e8857bf8b893842a1062642b",
+      "after": "e6d54510ddeb277e181647759d8813e0860b07dd38422419fab05bdc67003264",
+      "edits": [
+        [10424, 0, "(object)"],
+        [10525, 0, "(object)"],
+        [11654, 0, "(object)"],
+        [11712, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/SDK/Samples/VistaBridge/Interop/NativeTaskDialogSettings.cs",
+      "before": "c13cbc0a1a57fb29cc445dec397f583eda49374a72c3a6f156727a3b22fea612",
+      "after": "1dada9fe3bfa51fe9fc7c83e6b1462c382c679ff3c8200638464fb0ad25037e2",
+      "edits": [
+        [2059, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/DailyTrigger.cs",
+      "before": "097fd73a351fdda74ae759fa1a78f7ddbcd1cd8908f06ee1bea6b5827d1b66cf",
+      "after": "9ec94bb53d483ffd4c290173fc5b291d0e45891e674f897d043439c4e9aa9c0e",
+      "edits": [
+        [2043, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/EventTrigger.cs",
+      "before": "a8fc43bf46451e2b070e144e883a2664ed12c28057d4db80f1ef039faea0f541",
+      "after": "b9e7019342e50222cc644b89dfee879c2f76afa1ad971ceb896f045d2556daca",
+      "edits": [
+        [1960, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/MonthlyDOWTrigger.cs",
+      "before": "cf7979da4111e2441cb2bbdb26051e252b2db1020f1da921feaf0d9bdb28360c",
+      "after": "a887fac55879cc45ec6c184493df58beae7cf5f49f74b07c26f634de496faa43",
+      "edits": [
+        [4412, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/MonthlyTrigger.cs",
+      "before": "5fae0829251647f61dbeaba4df9b0204b948bcb086a2c9a9dd3b17d0108ad29f",
+      "after": "acd52bbff4a44c5d33256db95f5377e34fbcb900904a8e7c63822d2fb51d1536",
+      "edits": [
+        [3412, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/SessionStateChangeTrigger.cs",
+      "before": "e8ecc2ae6465dddb7ec759a53f6ecf711515fd995f3e1e9b23e5a265f1d4111c",
+      "after": "73e30987cbcff253cff0e41e83c2a3f3d5581862819fe8d0405a0cefa4ccc56d",
+      "edits": [
+        [2157, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/TaskService.cs",
+      "before": "961ab546696995601f20d0708f4d3c21c32aea8ef4013e33886a2bddd276cee2",
+      "after": "d07d10f217b3519dc6bd3f2206429c0af0af3a3f18eb4bdac5c4280ef88aaa60",
+      "edits": [
+        [481, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/V2Interop/TaskSchedulerClass.cs",
+      "before": "e0c9016e15881ec14b4b69fabc782abab6f15754589f3e346c3da5d7eaee2b85",
+      "after": "165e702cd26db8403ae62d2ede438428300930ee4ff1c457ba4c891dc96ee4aa",
+      "edits": [
+        [307, 0, "(short)"]
+      ]
+    },
+    {
+      "path": "Microsoft/Win32/TaskScheduler/WeeklyTrigger.cs",
+      "before": "a8beb7da72836ad71cb77bd6e07018983dcedd9a08930882517987eb1d73d310",
+      "after": "399f5f7f7348b05e3241378e13ce406e31e4eab2b7f133636a9f25c7b094509b",
+      "edits": [
+        [2718, 0, "(object)"]
+      ]
+    },
+    {
+      "path": "Properties/AssemblyInfo.cs",
+      "before": "e9977a35c78ba2ce43d32c694919115ca3e786093d8cc015e74047082070caab",
+      "after": "97c2682c13e7bbe053331efdf4a409fe4d124253d9677c4ee9e226df586efcc8",
+      "edits": [
+        [213, 15, "Fences Settings (local primary-display build)"],
+        [264, 24, "Fences 3.1.8.5 with local primary-display layout changes"],
+        [326, 0, "Local layout build"]
+      ]
+    },
+    {
+      "path": "Security/WinTrust/WinTrustData.cs",
+      "before": "9c329dc35a4e3a823c4a3649e333a9a9b5857cb56b8b6ece1c70e66ed22c8d19",
+      "after": "149f430704761612aab1a804abfa9cba709bc76abe0d52bf7b87a4d26fc22e91",
+      "edits": [
+        [1152, 0, "(object)"]
+      ]
+    }
+  ]
+}
